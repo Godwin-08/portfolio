@@ -414,7 +414,7 @@ export const PROJECTS: Project[] = [
     tagline: 'Planificateur de révisions intelligent, 100 % navigateur, avec recalcul en temps réel',
     category: 'Web / SI',
     isFeatured: false,
-    order: 12,
+    order: 13,
     context: 'Académique (Individuel)',
     period: '2025–2026',
     summary:
@@ -502,7 +502,7 @@ export const PROJECTS: Project[] = [
     tagline: 'Application de gestion de la santé scolaire : dossiers élèves, consultations, agenda et statistiques',
     category: 'Web / SI',
     isFeatured: false,
-    order: 8,
+    order: 11,
     context: 'Académique (Individuel)',
     period: '2025–2026',
     summary:
@@ -583,7 +583,7 @@ export const PROJECTS: Project[] = [
     tagline: 'Boutique e-commerce en POO : catalogue, panier dynamique, commandes et facturation',
     category: 'Web / SI',
     isFeatured: false,
-    order: 13,
+    order: 14,
     context: 'Académique (Équipe)',
     period: '2025–2026',
     summary:
@@ -665,7 +665,7 @@ export const PROJECTS: Project[] = [
     category: 'Machine Learning',
     isFeatured: false,
     isFlagship: false,
-    order: 9,
+    order: 12,
     context: 'Académique (Équipe)',
     period: '2025–2026',
     summary:
@@ -802,7 +802,7 @@ export const PROJECTS: Project[] = [
     tagline: 'Agrégation multidimensionnelle de ventes B2B en gros et audit de formule financière.',
     category: 'Data Analysis',
     isFeatured: false,
-    order: 10,
+    order: 7,
     context: 'Projet guidé DataCamp',
     period: 'SQL Data Analyst',
     summary:
@@ -842,7 +842,7 @@ export const PROJECTS: Project[] = [
     tagline: 'Analyse biostatistique SQL : évaluation psychométrique comparative (PHQ-9, SCS, ASISS) selon le statut et la durée de séjour.',
     category: 'Data Analysis',
     isFeatured: false,
-    order: 11,
+    order: 10,
     context: 'Projet guidé DataCamp',
     period: 'SQL Data Analyst',
     summary:
@@ -880,7 +880,7 @@ export const PROJECTS: Project[] = [
     tagline: 'Analyse exploratoire de données sous Python (Pandas) : filtrage temporel, durée modale et segmentation par genre.',
     category: 'Data Analysis',
     isFeatured: false,
-    order: 7,
+    order: 8,
     context: 'Projet guidé DataCamp',
     period: 'Python Data Analyst',
     summary:
@@ -967,7 +967,7 @@ export const PROJECTS: Project[] = [
     tagline: 'Analyse exploratoire avec pandas des scores SAT des lycées publics de New York et de leur répartition par borough.',
     category: 'Data Analysis',
     isFeatured: false,
-    order: 14,
+    order: 9,
     context: 'Projet guidé DataCamp',
     period: 'DataCamp DataLab',
     summary:

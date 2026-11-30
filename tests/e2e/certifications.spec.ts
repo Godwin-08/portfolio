@@ -187,6 +187,18 @@ const certificates = [
     verificationUrl:
       'https://www.datacamp.com/completed/statement-of-accomplishment/course/155f470f0fc55a1e1f222ba27e6168439da1d01f',
   },
+  {
+    id: 'joining-data-with-pandas',
+    title: 'Joining Data with pandas',
+    credentialType: 'course',
+    importance: 3,
+    completedOn: '2026-11-30',
+    reference: '51,147,231',
+    documentPath: '/certifications/joining-data-with-pandas.pdf',
+    contentType: 'application/pdf',
+    verificationUrl:
+      'https://www.datacamp.com/completed/statement-of-accomplishment/course/ae3e61aa0680afd009afb46505024115c8d74d6f',
+  },
 ];
 
 test('DataCamp certifications and courses show their verified records in French and English', async ({
@@ -201,8 +213,8 @@ test('DataCamp certifications and courses show their verified records in French 
       locale: 'fr',
       sectionName: 'Certifications',
       navigationLinkName: 'Certifications',
-      featuredCountText: 'Preuves principales : 2 sur 16',
-      listCountText: '14 cours répertoriés',
+      featuredCountText: 'Preuves principales : 2 sur 17',
+      listCountText: '15 cours répertoriés',
       filterGroup: 'Filtrer les cours par domaine',
       filterAll: 'Tous les cours',
       filterSql: 'SQL',
@@ -216,7 +228,7 @@ test('DataCamp certifications and courses show their verified records in French 
       includedCoursesHeading: 'Cours de ce parcours (11)',
       sqlCountText: '8 cours répertoriés',
       statisticsCountText: '1 cours répertorié',
-      dataAnalysisCountText: '5 cours répertoriés',
+      dataAnalysisCountText: '6 cours répertoriés',
       navigationLabel: 'Navigation principale',
       backText: 'Retour aux certifications et formations',
       detailPath: (id: string) => `/certifications/${id}`,
@@ -258,8 +270,8 @@ test('DataCamp certifications and courses show their verified records in French 
       locale: 'en',
       sectionName: 'Certifications',
       navigationLinkName: 'Certifications',
-      featuredCountText: 'Key evidence: 2 of 16',
-      listCountText: '14 courses listed',
+      featuredCountText: 'Key evidence: 2 of 17',
+      listCountText: '15 courses listed',
       filterGroup: 'Filter courses by subject',
       filterAll: 'All courses',
       filterSql: 'SQL',
@@ -273,7 +285,7 @@ test('DataCamp certifications and courses show their verified records in French 
       includedCoursesHeading: 'Courses in this track (11)',
       sqlCountText: '8 courses listed',
       statisticsCountText: '1 course listed',
-      dataAnalysisCountText: '5 courses listed',
+      dataAnalysisCountText: '6 courses listed',
       navigationLabel: 'Main navigation',
       backText: 'Back to certifications and courses',
       detailPath: (id: string) => `/en/certifications/${id}`,

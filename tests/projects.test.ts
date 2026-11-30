@@ -20,9 +20,9 @@ describe('Data Layer - Projects', () => {
   it('should display all project cards in their configured order', () => {
     expect(getAllProjects().map(({ id }) => id)).toEqual([
       'gtm', 'olist', 'grocery-store-sales', 'acp', 'afc', 'goodthought-sql-analysis',
-      'investigating-netflix-movies', 'sante-scolaire', 'pneumonia-detection',
-      'motorcycle-parts-sales', 'students-mental-health', 'revision-flow', 'novastore',
-      'exploring-nyc-public-school-test-scores',
+      'motorcycle-parts-sales', 'investigating-netflix-movies',
+      'exploring-nyc-public-school-test-scores', 'students-mental-health',
+      'sante-scolaire', 'pneumonia-detection', 'revision-flow', 'novastore',
     ]);
     for (const messages of [frMessages, enMessages]) {
       expect(Object.keys(messages.projects.cards).sort()).toEqual(

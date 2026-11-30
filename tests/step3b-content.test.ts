@@ -93,11 +93,11 @@ describe('step 3B targeted content corrections', () => {
     );
 
     expect(frenchAnswer.directAnswer).toContain(
-      '14 attestations de cours et 1 attestation de parcours'
+      '15 attestations de cours et 1 attestation de parcours'
     );
     expect(frenchAnswer.directAnswer).toContain('preuve disponible');
     expect(englishAnswer.directAnswer).toContain(
-      '14 course completion certificates'
+      '15 course completion certificates'
     );
     expect(englishAnswer.directAnswer).toContain(
       '1 track completion certificate'
